@@ -8,7 +8,7 @@ id==1.6.1
 idna==3.18
 iniconfig==2.1.0
 jaraco.classes==3.4.0
-jaraco.context==6.0.1
+jaraco.context==6.1.2
 jaraco.functools==4.3.0
 keyring==25.7.0
 markdown-it-py==3.0.0
@@ -21,13 +21,13 @@ pluggy==1.6.0
 pycodestyle==2.14.0
 pyflakes==3.4.0
 Pygments==2.20.0
-pytest==8.4.2
+pytest==9.1.1
 readme_renderer==44.0
-requests==2.32.5
+requests==2.34.2
 requests-toolbelt==1.0.0
 rfc3986==2.0.0
 rich==15.0.0
 scoremipsum==0.0.9
 tomli_w==1.2.0
 twine==6.2.0
-urllib3==2.6.3
+urllib3==2.7.0
