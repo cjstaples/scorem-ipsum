@@ -16,7 +16,7 @@ mccabe==0.7.0
 mdurl==0.1.2
 more-itertools==10.8.0
 nh3==0.3.6
-packaging==26.2
+packaging==26.3
 pluggy==1.6.0
 pycodestyle==2.14.0
 pyflakes==3.4.0
