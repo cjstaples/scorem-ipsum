@@ -1,4 +1,4 @@
-certifi==2026.6.17
+certifi==2026.7.22
 charset-normalizer==3.4.9
 docutils==0.23
 flake8==7.3.0
