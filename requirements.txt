@@ -30,4 +30,4 @@ rich==15.0.0
 scoremipsum==0.0.9
 tomli_w==1.2.0
 twine==6.2.0
-urllib3==2.7.0
+urllib3==2.8.0
